@@ -104,3 +104,11 @@ dist
 
 # TernJS port file
 .tern-port
+
+# added during archive
+.vs/
+bin/
+obj/
+node_modules/
+*.user
+UpgradeLog*.htm
